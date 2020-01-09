@@ -1,0 +1,11 @@
+__TOC__
+
+== My Info ==
+* '''Name:''' Darren Chan
+* '''Github Handle:''' DC123456789
+* '''Link to course Repo:''' https://github.com/bcb420-2020/student_DC123456789
+
+== Journal Entries ==
+[[Entry 1 - Initial Course Setup|Entry #1 - Initial Course Setup (Jan 9 - )]]
+
+== Insights ==
