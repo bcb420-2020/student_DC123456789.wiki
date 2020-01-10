@@ -2,7 +2,7 @@ __TOC__
 
 == Objective ==
 : The objective is to setup my repository and journal wiki as well as install and prepare Docker.
-: '''Time estimated:''' 0.75 h <br> '''Time taken:''' <br> '''Date started:''' 2020-01-09 <br> '''Date completed:''' 
+: '''Time estimated:''' 0.75 h <br> '''Time taken:''' 2 h <br> '''Date started:''' 2020-01-09 <br> '''Date completed:''' 2020-01-10 
 
 == Progress ==
 === Set Up Repository ===
@@ -12,7 +12,10 @@ __TOC__
 : Created Journal homepage using the same format as that of the sample Student Wiki and filled in necessary personal information. Added link to wiki on main Student Wiki page.
 
 === Install and Set Up Docker ===
-: My computer only has Windows 10 Home, so it cannot install Docker. Used the install of Docker Toolbox that I had from an earlier course instead to create an image file using the DockerFile provided.
+: My computer only has Windows 10 Home, so it cannot install Docker. Used the install of Docker Toolbox that I had from an earlier course instead to create an image file using the DockerFile provided. Used the following commands in the folder containing the BCB420 DockerFile:
+* <code>docker build ./</code>
+* <code>docker run -e PASSWORD=password --name test bioconductor/release_core2</code>
+* <code>docker kill test</code>
 
 == Conclusion and Outlook ==
 * The Github MediaWiki seems simple enough for now, but we'll see if there are any annoying differences moving forwards as I try to put in more complicated things into my journal entries.
