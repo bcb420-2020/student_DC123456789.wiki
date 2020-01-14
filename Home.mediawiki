@@ -6,7 +6,7 @@ __TOC__
 * '''Link to course Repo:''' https://github.com/bcb420-2020/student_DC123456789
 
 == Journal Entries ==
-[[Entry 1 - Initial Course Setup|Entry #1 - Initial Course Setup (Jan 9 - Jan 10)]]
+[[Entry 1 - Initial Course Setup|Entry #1 - Initial Course Setup (Jan 9 - Jan 10)]]<br>
 [[Entry 2 - Preparatory Materials|Entry #2 - Preparatory Materials (Jan 14 - )]]
 
 == Insights ==
