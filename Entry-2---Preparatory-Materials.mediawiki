@@ -1,0 +1,18 @@
+__TOC__
+
+== Objective ==
+: The objective is to review all of the prerequisite preparatory bioinformatics and R material needed for the rest of this course.
+: '''Time estimated:''' 3 h <br> '''Time taken:'''  h <br> '''Date started:''' 2020-01-14 <br> '''Date completed:''' 
+
+== Progress ==
+=== Review Basic Course Prep ===
+: 
+
+=== Review R Basics ===
+: 
+
+=== Review Bioinformatics Basics ===
+: 
+
+== Conclusion and Outlook ==
+* 
