@@ -2,17 +2,35 @@ __TOC__
 
 == Objective ==
 : The objective is to review all of the prerequisite preparatory bioinformatics and R material needed for the rest of this course.
-: '''Time estimated:''' 3 h <br> '''Time taken:'''  h <br> '''Date started:''' 2020-01-14 <br> '''Date completed:''' 
+: '''Time estimated:''' 3 h <br> '''Time taken:'''   <br> '''Date started:''' 2020-01-14 <br> '''Date completed:''' 
 
 == Progress ==
 === Review Basic Course Prep ===
-: 
+: Quickly read through each of the workbook pages.
+* '''Wiki Editing''' - Skimmed over quickly given that I've become quite comfortable with MediaWiki over the last term. Noted the features missing in the Github implementation, particularly templates.
+* '''Course Journal''' - Not much difference from BCH441. However, we no longer have small individual modules, which means that I'll need to figure out some other way of dividing the journal up, probably one page for each assignment with a number of sections.
+* '''Insights''' - same idea as BCH441.
+* '''Plagiarism and Academic Integrity''' - Remember to cite any and every piece of code, data, idea, and anything else that you use. If in doubt, cite it anyway.
+* '''Data Backup Best Practices''' - Back up your data or you'll surely regret it.
+* '''Netiquette''' - Don't be rude, don't sound entitled, be on topic.
+* '''Technical Questions''' - Post as much as possible to reproduce your problem, and no more. Make sure your problems are clearly communicated.
+* '''Information Sources for Bioinformatics''' - Lots of resources out there on the Internet, be wary of older services as bioinformatics can move very quickly.
 
 === Review R Basics ===
-: 
+: Briefly read over the R pages. Most of the material is review of programming concepts and syntax that I'm now familiar with, though there are still a few good reminders there (e.g. the proper uses of the $ operator and the difference between the two or/and operators).
 
 === Review Bioinformatics Basics ===
-: 
+* Abstractions for Bioinformatics - In order to make computational analyses and predictions on biological entities, we need to model it in some sort of abstraction, which we want to be rich enough to contain the relevant information we care about but simple and rigorous enough that we can feasibly perform our computations.
+* Storing Data - Data can be stored in many ways, from simple text files to R data structures to full-scale SQL databases, depending on how large and reliable you need it the database to be.
+* Bioinformatics Databases - Databases have many internal components that handle search, storage, and user/administrator actions. Bioinformatics is heavily dependent on the vast wealth of databases out there.
+* NCBI Data services - The Entrez system can be use to search across all of the NCBI databases, which include detailed protein sequence/gene information and the Pubmed scientific literature database.
+* Data Integration
+* Expression Analysis
+* Gene Expression Omnibus
+* Differential Gene Expression
+* Multiple Testing and Significance
+* GEO2R
 
 == Conclusion and Outlook ==
+* All review here, given that I worked through all of these units almost verbatim last term in BCH441.
 * 
