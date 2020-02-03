@@ -6,10 +6,12 @@ __TOC__
 
 == Progress ==
 === Select an Expression Data Set ===
-: 
+: Scanned through GEO Datasets for data sets of interest, filtering by publication date in the last 5 years (up to January 31) with expression profiling by high throughput sequencing on at least 3 samples. Chose [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120891 GSE120891] (Differential expression of genes in fibroblasts and epithelial cells infected with dsDNA viruses) as my data set of choice.
 
 === Clean the data and map to HUGO symbols ===
-:
+: Used the following Docker (Toolbox) command to create a container using the course docker image linked to my BCB420 directory:
+: <code>docker run -e PASSWORD=password --rm -p 8787:8787 -v "/c/Users/chand/Documents/School/Year 4/BCB420:/home/rstudio" risserlin/bcb420-base-image</code> 
+: 
 
 === Apply Normalization ===
 : 
