@@ -1,0 +1,20 @@
+__TOC__
+
+== Objective ==
+: The objective is to setup my repository and journal wiki as well as install and prepare Docker.
+: '''Time estimated:''' 4 h <br> '''Time taken:'''  h <br> '''Date started:''' 2020-02-01 <br> '''Date completed:''' 2020-02- 
+
+== Progress ==
+=== Select an Expression Data Set ===
+: 
+
+=== Clean the data and map to HUGO symbols ===
+:
+
+=== Apply Normalization ===
+: 
+
+=== Interpret and Document ===
+
+== Conclusion and Outlook ==
+* 
