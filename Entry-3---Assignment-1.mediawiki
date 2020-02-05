@@ -2,7 +2,7 @@ __TOC__
 
 == Objective ==
 : The objective is to setup my repository and journal wiki as well as install and prepare Docker.
-: '''Time estimated:''' 4 h <br> '''Time taken:'''  h <br> '''Date started:''' 2020-02-01 <br> '''Date completed:''' 2020-02- 
+: '''Time estimated:''' 4 h <br> '''Time taken:''' 10 h <br> '''Date started:''' 2020-02-01 <br> '''Date completed:''' 2020-02-04 
 
 == Progress ==
 === Select an Expression Data Set ===
@@ -10,13 +10,13 @@ __TOC__
 
 === Clean the data and map to HUGO symbols ===
 : Used the following Docker (Toolbox) command to create a container using the course docker image linked to my BCB420 directory:
-: <code>docker run -e PASSWORD=password --rm -p 8787:8787 -v "/c/Users/chand/Documents/School/Year 4/BCB420:/home/rstudio" risserlin/bcb420-base-image</code> 
-: 
+: <code>docker run -e PASSWORD=password --rm -p 8787:8787 -v "/c/Users/chand/Documents/School/Year 4/BCB420/Github Repository:/home/rstudio" risserlin/bcb420-base-image</code> 
+: Wrote code to download dataset from GEO (saving it to avoid having to download in the future) and then compute overview statistics. Cleaned the data by removing all rows that do not have at least 1 count per million in at least 2 samples. Mapped the Emsembl IDs to HUGO symbols using the <code>biomaRt</code> package - not successful for ~2600 of them. Significantly delayed by Biomart constantly going down and cutting off before the conversion ended - eventually solved this by using a mirror to query data from. Managed to get ~600 by looking at an older version of Ensembl (GRCh37) and then a few more by mapping to gene name and using the HGNChelper to try to convert it into a HUGO identifier. Found that about 12 identifiers were doubled (two Ensembl IDs mapping to one HUGO identifier), merged them by adding up the counts. Removed the remaining rows that no identifiers could be found for so the HUGO identifiers could be used as the row names.
 
 === Apply Normalization ===
-: 
-
-=== Interpret and Document ===
+: Applied TMM normalization as by the lecture slides. Plotted boxplots and density plots before and after; not much change, though expected as the data didn't have high variance in the first place. Also added an MDS plot of the normalized data, which showed around 3 clusters of samples. Replicates were very close to each other and samples of the same cell line fairly close, as expected.
 
 == Conclusion and Outlook ==
-* 
+* Anything that involves downloading data from an Internet service should be considered dangerous and avoided if at all possible. The slow pace at which it works and the possibility of outages - particularly if you're working with large data sets, which may fail in the middle - makes it the main bottleneck at times.
+* R notebooks are kind of cool and interesting to use, although the limitations of RStudio (e.g. it's not clear when the html file autocompiles) do make it a little annoying to use sometimes.
+* Somewhat surprisingly, mapping identifiers turned out to be the hairiest part of the assignment. Not only was trying to get the query all the way through a major challenge, but trying to figure out how to map the other identifiers was also a bit of a task. Of all the parts it also required the most splitting, merging, and manipulating of data frames, which while ostensibly easy to do in R can still become rather syntactically complicated and difficult to understand very quickly. 
