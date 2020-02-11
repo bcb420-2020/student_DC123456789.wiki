@@ -1,0 +1,36 @@
+__TOC__
+
+== Objective ==
+: The objective of this assignment is to explore the different resources and databases for human genome annotations that exist. 
+: '''Time estimated:''' 1 h <br> '''Time taken:''' 1 h <br> '''Date started:''' 2020-02-10 <br> '''Date completed:''' 2020-02-11 
+
+== Progress ==
+=== Search for Human Gene Annotation Data Set ===
+: Scanned through the 2019 Database issue of Nucleic Acids Research to discover the [http://bigd.big.ac.cn/nucmap/index.php NucMap] human gene annotation data set.
+
+=== Find Information about Data Set ===
+'''What sort of data is it? What sort of information does it offer us?'''
+: The NucMap database contains information about the number and position of nucleosomes on the genome, with a particular focus on the area around the transcription start sites of genes and transcripts. The data spans a wide variety of different cell types/experiments and a number of different species, including humans.
+
+'''When and where was it published? Was it published?'''
+: The [https://academic.oup.com/nar/article/47/D1/D163/5134334 paper (NucMap: a database of genome-wide nucleosome positioning map across species)] on the service was published in 2019 on Nucleic Acids Research, with the database itself launching earlier in 2018.
+
+'''Is this annotation set updated regularly or is it a static source?'''
+: The database services were updated a few times in 2018, but the annotation sets themselves appear not to have been updated since the initial release.
+
+'''Where can I find this data? (link to the download web address or ftp site or publication where it can be found)'''
+: The database can be found at [http://bigd.big.ac.cn/nucmap/index.php http://bigd.big.ac.cn/nucmap/index.php], with file downloads at [http://bigd.big.ac.cn/nucmap/Download.php this specific page].
+
+'''How is the data formatted and released? Does it exist in some sort of standard file format?'''
+: All data is available to download in bigwig format. The data can also be accessed through the database website in the form of tables for each gene/transcript and in genome browsers.
+
+'''What identifiers are associated with these annotations?'''
+: The primary identifier associated with each annotation is the transcript NCBI Reference Sequence.
+
+== Conclusion and Outlook ==
+* Trying to find a good database was the most difficult part of the assignment - while there are a lot listed, a lot of them relate to expression, transcription, and or RNA transcripts and it was somewhat difficult to find one that stood out and was more interesting.
+* The NucMap genome browser was definitely somewhat difficult to understand, with somewhat of an information overload when clicking on features that makes it difficult to tell what's going on - shows the importance of a good UI!
+* Was mildly surprised to learn that the data is stored in a format built specifically for genome browsers - there really are data formats specifically designed for almost everything apparently, which while efficient for its intended use makes you wonder how annoying it must be if you're accessing data and services outside of your usual niche and be constantly looking for new packages to unpack the data you're getting. 
+
+== References ==
+NucMap: a database of genome-wide nucleosome positioning map across species, Nucleic Acids Research, Volume 47, Issue D1, 8 January 2019, Pages D163–D169. https://doi.org/10.1093/nar/gky980
