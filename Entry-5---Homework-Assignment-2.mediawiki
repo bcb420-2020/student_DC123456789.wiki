@@ -1,0 +1,35 @@
+__TOC__
+
+== Objective ==
+: The objective of this assignment is to learn how to run and analyze the results of a gene enrichment analysis, using g:Profiler as the tool of choice.
+: '''Time estimated:''' 1 h <br> '''Time taken:''' 1 h <br> '''Date started:''' 2020-02-24 <br> '''Date completed:''' 2020-02-25 
+
+== Progress ==
+=== Run g:Profiler Enrichment Analysis ===
+: Ran a [https://biit.cs.ut.ee/gprofiler/gost g:Profiler Enrichment Analysis] on the [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt given human genelist] using the Reactome, Go biological process, and WikiPathways data sources and the Benjamini-Hochberg FDR Significance Threshold on the g:GOSt option. The [https://biit.cs.ut.ee/gplink/l/w84Cw5XcQW query results] included 126 Reactome entries, 1359 Go biological process entries, and 35 WikiPathways entries.
+
+=== Enrichment Analysis Questions ===
+'''What is the top term returned in each data source?'''
+: The top term in the Reactome results is Immune System (REAC:R-HSA-168256), the top in Go biological process is immune response (GO:0006955), and the top in WikiPathways is TYROBP Causal Network (WP:WP3945).
+
+'''How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)'''
+: The top Reactome result (Immune System, REAC:R-HSA-168256) has 2146 genes in its geneset, the top Go biological process result (immune response, GO:0006955) has 2286 genes in its geneset, and the top WikiPathways result (TYROBP Causal Network, WP:WP3945) has 61 genes in its geneset.
+
+'''How many genes from our query are found in the above genesets?'''
+: The top Reactome result (Immune System, REAC:R-HSA-168256) has 217 genes in the query, the top Go biological process result (immune response, GO:0006955) has 280 genes in the query, and the top WikiPathways result (TYROBP Causal Network, WP:WP3945) has 27 genes in the query.
+
+'''Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?'''
+: Yes. The top Reactome result is now Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (REAC:R-HSA-198933) and the top Go biological process result is now response to interferon-gamma (GO:0034341). The top WikiPathways result remained TYROBP Causal Network (WP:WP3945).
+
+'''Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
+: On the basis of the large number of results relating to immune cells and response, this link most likely represents the immunoreactive expression subtype of ovarian cancer.
+
+'''Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?'''
+: TFEC is associated with the following GO biological process terms: response to stimulus (GO:0050896), response toe stress (GO:0006950), cellular response to stimulus (GO:0051716), positive regulation of biological process (GO:0048518), biological regulation (GO:0065007), regulation of biological process (GO:0050789), positive regulation of cellular process (GO:0048522), regulation of cellular process (GO:0050794), negative regulation of biological process (GO:0048519), positive regulation of cellular metabolic process (GO:0031325), positive regulation of nitrogen compound metabolic process (GO:0051173), cellular process (GO:0009987), positive regulation of metabolic process (GO:0009893), and positive regulation of macromolecule metabolic process (GO:0010604). TFEC was not associated with any Reactome or WikiPathways pathways.
+
+== Conclusion and Outlook ==
+* The g:Profiler gives a truly large amount of terms, particularly GO biological process terms, with a statistically significant relationship. While in this case it was easy to scan the first few terms and notice a strong relationship with the immune system in general, I do wonder what would be done if the results were more ambiguous.
+* Navigating and manipulating the tables was in general somewhat slow and a bit hard to figure out, not entirely surprising given their size and number of features but still somewhat annoying.  
+
+== References ==
+Uku Raudvere, Liis Kolberg, Ivan Kuzmin, Tambet Arak, Priit Adler, Hedi Peterson, Jaak Vilo: g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update) Nucleic Acids Research 2019; doi:10.1093/nar/gkz369.
