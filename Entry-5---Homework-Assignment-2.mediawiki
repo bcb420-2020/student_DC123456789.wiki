@@ -2,7 +2,7 @@ __TOC__
 
 == Objective ==
 : The objective of this assignment is to learn how to run and analyze the results of a gene enrichment analysis, using g:Profiler as the tool of choice.
-: '''Time estimated:''' 1 h <br> '''Time taken:''' 1 h <br> '''Date started:''' 2020-02-24 <br> '''Date completed:''' 2020-02-25 
+: '''Time estimated:''' 1 h <br> '''Time taken:''' 1 h <br> '''Date started:''' 2020-02-24 <br> '''Date completed:''' 2020-02-24
 
 == Progress ==
 === Run g:Profiler Enrichment Analysis ===
