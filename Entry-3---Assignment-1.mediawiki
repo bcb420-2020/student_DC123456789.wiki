@@ -1,7 +1,7 @@
 __TOC__
 
 == Objective ==
-: The objective is to setup my repository and journal wiki as well as install and prepare Docker.
+: The objective of this assignment is to choose an interesting data set and prepare it for analysis.
 : '''Time estimated:''' 4 h <br> '''Time taken:''' 10 h <br> '''Date started:''' 2020-02-01 <br> '''Date completed:''' 2020-02-04 
 
 == Progress ==
