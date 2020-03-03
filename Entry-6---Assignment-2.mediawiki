@@ -1,0 +1,20 @@
+__TOC__
+
+== Objective ==
+: The objective of this assignment is to analyze differential gene expression in the dataset chosen and cleaned in Assignment 1 and interpret the results.
+: '''Time estimated:''' 8 h <br> '''Time taken:'''  h <br> '''Date started:''' 2020-03-01 <br> '''Date completed:''' 2020-03-
+
+== Progress ==
+=== Conduct Differential Gene Expression Analysis ===
+: Decided to only analyze CMV-infected samples compared with the negative control (mock infection), so all the HSV1 and Ad5 samples and their associated controls were removed. This involved quite a bit of manipulation to properly map sample names to factors, as there were a lot of inconsistencies (e.g. switching the order of cell type and infection agent, not listing the cell type at all, using different names etc.). Forgot to put <code>stringsAsFactors = FALSE</code> initially - this made trying to manipulate the samples data frame much more difficult than it should have been. Made MDS plots to show CMV-infected vs. negative control as well as between the three different cell types, both of which showed clear differences and so were included in the analysis. 
+: Used the Limma package to perform analysis using a linear model and got a surprisingly large number of relevant genes; looked more closely at the different cell types and saw very significant differences between them, so removed those from the analysis and performed a simple test using just CMV-infected vs. mock infected MRC5 cells. The re-analysis gave a somewhat smaller amount (10127), but still a lot, so I used the Bonferroni correction (over the other alternatives) to get 1793 significantly different genes. Created an MA plot (finding the syntax for this proved to be rather frustrating, in large part because of rather thin documentation and different packages/functions using different names for the same concept - the solution ended up being very simple, and it would have been very easy to get if it function arguments and return values had simply been explained more clearly). 
+: The initial MA Plot was not very useful, as it was completely dominated by a few outliers, so another one was plotted focusing on the central area where most of the points were. Highlighting the statistically significant genes found by the Limma linear model did not reveal any significant pattern there, other than a moderate bias away from the midpoint line. The heatmap showed a very stark contrast between the two conditions, with about half the genes strongly expressed in the CMV-infected and weakly in all the mock infected samples, and vice versa with the other half of the genes - almost suspiciously strongly, though the strength of the differences in the heatmap is consistent with the large number of statistically significantly different genes found in the analysis.
+
+=== Run Thresholded Over-Representation Analysis ===
+: 
+
+=== Interpret Analysis Results ===
+: 
+
+== Conclusion and Outlook ==
+* Proper documentation and good error messages are very, very important. Many hours on this assignment were wasted because it took just too long to figure out what the right syntax for an unfamiliar function is, or why a completely incomprehensible error message pops up. In a dynamically-typed language like R where types and inputs are much more flexible, this is even more important, and in many cases sadly lacking.
