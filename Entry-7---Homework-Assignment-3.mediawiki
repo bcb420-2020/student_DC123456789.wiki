@@ -1,0 +1,27 @@
+__TOC__
+
+== Objective ==
+: The objective of this assignment is to understand how to run and interpret a basic GSEA Analysis.
+: '''Time estimated:''' 1 h <br> '''Time taken:''' 1 h <br> '''Date started:''' 2020-03-09 <br> '''Date completed:''' 2020-03-09
+
+== Progress ==
+=== Run GSEA Analysis ===
+: Downloaded and installed [https://www.gsea-msigdb.org/gsea/downloads.jsp GSEA v4.0.3 for Windows]. Ran GSEA Preranked tool using the given the [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk mesenchymal vs. immunoreactive gene rank file] and the [http://download.baderlab.org/EM_Genesets/February_01_2020/Human/symbol/Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt genesets from the baderlab geneset collection from February 1, 2020 containing GO biological process, no IEA and pathways] for genesets with a size between 15 and 200.
+
+=== GSEA Analysis Questions ===
+'''Explain the reasons for using each of the above parameters.'''
+: The gene set sizes are so that we get reasonable functional/pathway categories, so that we don't get very large genesets that are too general to be of much use for inference or very small genesets that are too specific to tell us much that we wouldn't already get just from looking at our initial gene list. Gene set permutation was used because we only have 2 phenotypes, far too few for phenotype permutation to be applicable.
+
+'''What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:'''
+* '''What is its pvalue, ES, NES and FDR associated with it?'''
+* '''How many genes in its leading edge?'''
+* '''What is the top gene associated with this geneset?'''
+: The top gene set for the Mesenchymal subtype is HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION, with a p-value of 0, enrichment score of 0.865, normalized enrichment score of 2.609, and FDR q-value of 0. Its leading edge has 110 genes, and the top gene associated with this geneset is FBN1.
+: The top gene set for the Immunoreactive subtype is HALLMARK_INTERFERON_ALPHA_RESPONSE, with a p-value of 0, enrichment score of -0.859, normalized enrichment score of -3.037, and FDR q-value of 0. Its leading edge has 26 genes, and the top gene associated with this geneset is PROCR.
+
+== Conclusion and Outlook ==
+* Relatively straightforward process, apart from a little bit of older, unintuitive UI in the GSEA software (particularly when trying to figure out how much longer the analysis had to run). The results page, particularly for the negative (immunoreactive subtype) results, were also a little confusing to interpret properly.
+
+== References ==
+: Subramanian, Aravind, et al. "Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles." Proceedings of the National Academy of Sciences 102.43 (2005): 15545-15550.
+: Mootha, V., Lindgren, C., Eriksson, K. et al. PGC-1α-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes. Nat Genet 34, 267–273 (2003). https://doi.org/10.1038/ng1180
