@@ -6,7 +6,9 @@ __TOC__
 
 == Progress ==
 === Non-thresholded Gene set Enrichment Analysis ===
-: Decided to try running GSEA from R in Docker, so ran <code>docker pull risserlin/em_base_image:em_testing</code> to download the new image that contains GSEA.
+: Decided to try running GSEA from R in Docker, so ran <code>docker pull risserlin/em_base_image:em_testing</code> to download the new image that contains GSEA. Create and ran a container with the following command:
+: <code>docker run -e PASSWORD=password --rm -p 8787:8787 -v "/c/Users/chand/Documents/School/Year 4/BCB420/Github Repository:/home/bioc/rstudio/projects" risserlin/em_base_image:em_testing</code>
+Adapted code from the [https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html example enrichment pipeline] to perform the analysis
 
 === Visualize Gene set Enrichment Analysis in Cytoscape ===
 : 
