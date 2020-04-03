@@ -7,12 +7,14 @@ __TOC__
 
 == Journal Entries ==
 [[Entry 1 - Initial Course Setup|Entry #1 - Initial Course Setup (Jan 9 - 10)]]<br>
-[[Entry 2 - Preparatory Materials|Entry #2 - Preparatory Materials (Jan 14 - )]]<br>
+[[Entry 2 - Preparatory Materials|Entry #2 - Preparatory Materials (Jan 14 - Jan 21)]]<br>
 [[Entry 3 - Assignment 1|Entry #3 - Assignment 1: Data Set Selection and Initial Processing (Feb 1 - 4)]]<br>
 [[Entry 4 - Homework Assignment 1|Entry #4 - Homework Assignment 1: Human Genes Annotation Data Sets (Feb 10 - 11)]]<br>
 [[Entry 5 - Homework Assignment 2|Entry #5 - Homework Assignment 2: g:Profiler Enrichment Analysis (Feb 24)]]<br>
 [[Entry 6 - Assignment 2|Entry #6 - Assignment 2: Differential Gene expression and Preliminary ORA (Mar 1 - 3)]]<br>
 [[Entry 7 - Homework Assignment 3|Entry #7 - Homework Assignment 3: Practice Using GSEA (Mar 9)]]<br>
-[[Entry 8 - Assignment 3|Entry #8 - Assignment 3: Data set Pathway and Network Analysis (Mar 29 - )]]<br>
+[[Entry 8 - Assignment 3|Entry #8 - Assignment 3: Data set Pathway and Network Analysis (Mar 29 - Apr 3)]]<br>
 
 == Insights ==
+* Pretty much any substantial project (like these assignments) involving software and computers is going to take longer than you expect. Not necessarily because the task itself is particularly more difficult or time consuming than you expected, but because setting up and updating your software and environment and then trying to make sure that they still work together properly can become very hairy very quickly. Beware, plan accordingly, and don't be afraid to consult someone with more knowledge and experience, especially if your software is not fond of giving useful error messages.
+* The lack of good, well-documented, widely used formats for biological datasets is probably one of its biggest frustrations. Biological data is very messy, whether it be the fact that a single gene can have 10 different names - not all of which clearly related - and more egregiously a different unique identifier for each database with no clear, widely agreed upon master, despite the fact that most of the time there is no real meaningful reason at all why there couldn't be, the tendency for many files you will find to be disorganized, poorly or esoterically labelled, and unnecessarily difficult to extract information out of (to say nothing of why there are so many vastly different formats out there), or even the fact that some file formats themselves are surprisingly difficult to get useful, specific information on what exactly their specifications are (requiring an annoying degree of interpreting ambiguous or incomplete information, reverse-engineering from the files themselves, and far too much luck and finger-crossing). One might say that actually collecting and processing the data - if you didn't get it your self - can be almost as much work as actually doing the science of analyzing and modelling it.
