@@ -2,7 +2,7 @@ __TOC__
 
 == Objective ==
 : The objective of this assignment is to analyze differential gene expression in the dataset chosen and cleaned in Assignment 1 and interpret the results.
-: '''Time estimated:''' 12 h <br> '''Time taken:''' <br> '''Date started:''' 2020-03-29 <br> '''Date completed:''' 2020-
+: '''Time estimated:''' 12 h <br> '''Time taken:''' 24 h <br> '''Date started:''' 2020-03-29 <br> '''Date completed:''' 2020-04-03
 
 == Progress ==
 === Non-thresholded Gene set Enrichment Analysis ===
@@ -16,7 +16,11 @@ __TOC__
 : Initial annotation with defaults gave a lot of very small clusters; decided to adjust to get larger clusters. MCL granularity was adjusted from 2.5 to 2.0 to get better clusters; much smaller just results in all connected nodes being in the same cluster, which is not as useful. Made a summary network of the clusters.
 
 === Interpretation and Detailed View of Results ===
-: 
+: Problems with loading the data from the other two files, so decided to do a post analysis for the third part. Unable to filter the enrichment map by P-value as preferred; instead did a post analysis on an enrichment map filtered by Q-value with a threshold of 0.25, so this post analysis only looked at downregulated genes. Used the February 2020 HGNC symbol human disease phenotype geneset from the Bader lab (as it wasn't available for March or April).
+
+: While a number of new genesets were identified in the Non-Thresholded GSEA, overall the results here were mostly as expected from the previous assignment, corresponding well to the hypothesis that HCMV infection causes a cancer-like phenotype. However, there were some novel findings in the network, particularly the clusters relating to muscle cells and development and repair/homeostasis pathways.
 
 == Conclusion and Outlook ==
-* 
+* Many, many issues with trying to use Docker with the new em_base_image image (e.g. difficulties with running the GSEA, unable to connect to Cytoscape, issues with package installing that made it difficult to even use the other two assignments' code at times), which created considerable delays. It might have been easier to try to put GSEA jar into the old bcb420 image instead, given that it worked quite well in the last two assignments.
+* The Non-Thresholded GSEA definitely looked useful in that it not only confirmed many of the results from the Thresholded ORA, but provided a number of new enriched genesets that didn't fit into any of the themes from the Thresholded ORA (though still consistent with the hypothesis). It shows the power of trying different (but completmentary) techniques to analyze your data and then comparing the results.
+* Cytoscape is a rather interesting tool, although sometimes the controls are a little hard to follow and there simply don't appear to be good ways of doing certain things (e.g. creating a new enrichment map that's a subset of the one you're currently working with).
